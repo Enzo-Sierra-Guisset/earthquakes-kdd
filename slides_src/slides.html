@@ -72,13 +72,15 @@ table { border-collapse: collapse; font-size: 19px; } td, th { border: 1px solid
   <table><tr><th>Model</th><th>MAE</th><th>MAPE</th></tr>
   <tr><td>Naive</td><td>115</td><td>23 %</td></tr>
   <tr><td>Holt-Winters</td><td>128</td><td>25 %</td></tr>
-  <tr><td><b>ARIMA(1,0,1)</b></td><td><b>110</b></td><td><b>22 %</b></td></tr></table>
-  <p class="small">Peaks = aftershocks of big events (2021 : M8.1 Kermadec, M8.1 South Sandwich, M8.2 Alaska). Forecast 2025 ≈ 608 / month.</p>
+  <tr><td><b>ARIMA(1,0,1)</b></td><td><b>110</b></td><td><b>22 %</b></td></tr>
+  <tr><td>Prophet</td><td>143</td><td>28 %</td></tr></table>
+  <p class="small">Peaks = aftershocks of big events (2021 : M8.1 Kermadec, M8.1 South Sandwich, M8.2 Alaska). Prophet is the worst: it looks for a yearly seasonality that does not exist. Forecast 2025 ≈ 608 / month.</p>
   </div></div>
   <div class="n">5</div></div>
 
 <div class="s"><h2>Query 4 – Spatial : DBSCAN hotspots + plate boundaries</h2>
-  <img src="../results/q4_clusters.png" style="height:420px">
+  <img src="../results/q4_clusters.png" style="height:390px">
+  <p class="small" style="margin:0">OPTICS (lab method, same min_samples) : 128 small clusters but 57 % noise → DBSCAN kept for readable hotspots.</p>
   <div class="kpi" style="margin-top:6px"><div><b>39</b><span>hotspots (M≥5, eps 150 km, min 30)</span></div><div><b>26 %</b><span>noise (isolated earthquakes)</span></div><div><b>68 %</b><span>of earthquakes &lt; 100 km from a plate boundary</span></div></div>
   <div class="n">6</div></div>
 

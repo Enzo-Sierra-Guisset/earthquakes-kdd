@@ -20,8 +20,8 @@ Dimensions: temporal (`time`), spatial (`latitude`, `longitude`, `depth`, `place
 |---|------|-----------|-------------|
 | 1 | Grouping | groupby region: count, max magnitude, mean depth | top 10 regions = 52 % of earthquakes |
 | 2 | Frequent patterns | Apriori + association rules | Fiji → deep (confidence 79 %, lift 16) |
-| 3 | Temporal | monthly series, Naive vs Holt-Winters vs ARIMA (test = 2024) | ARIMA best, MAE 110 earthquakes/month |
-| 4 | Spatial | DBSCAN (haversine, eps 150 km) + distance to plate boundaries | 39 hotspots, 68 % < 100 km from a boundary |
+| 3 | Temporal | monthly series, Naive vs Holt-Winters vs ARIMA vs Prophet (test = 2024) | ARIMA best, MAE 110 earthquakes/month |
+| 4 | Spatial | DBSCAN (haversine, eps 150 km) compared with OPTICS + distance to plate boundaries | 39 hotspots, 68 % < 100 km from a boundary |
 
 ## Files
 ```
