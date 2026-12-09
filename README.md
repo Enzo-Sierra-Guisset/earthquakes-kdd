@@ -2,6 +2,8 @@
 
 Final project – Programming for Data Science (ESILV A4)
 
+Repository: https://github.com/Enzo-Sierra-Guisset/earthquakes-kdd
+
 **Team**
 - Enzo SIERRA-GUISSET (team head)
 - FirstName FAMILYNAME
