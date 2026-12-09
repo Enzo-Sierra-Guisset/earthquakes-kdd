@@ -6,8 +6,8 @@ Repository: https://github.com/Enzo-Sierra-Guisset/earthquakes-kdd
 
 **Team**
 - Enzo SIERRA-GUISSET (team head)
-- FirstName FAMILYNAME
-- FirstName FAMILYNAME
+- Kuresa RAMEN
+- Paul CHARMOILLE
 
 ## Dataset
 - **USGS Earthquake Catalog** – every earthquake of magnitude ≥ 4.5 from 2015-01-01 to 2024-12-31 (73 031 rows, 22 columns).
@@ -29,10 +29,8 @@ Dimensions: temporal (`time`), spatial (`latitude`, `longitude`, `depth`, `place
 ```
 SierraGuisset_notebook.ipynb    notebook (all functions + main block)
 SierraGuisset_dashboard.html    static export of the dashboard (evidence it works)
-SierraGuisset_slides.pdf        presentation slides
 data/                           earthquakes_2015_2024.csv, plate_boundaries.json
 results/                        figures of the 4 queries + dashboard screenshot
-slides_src/                     HTML sources of the slides
 ```
 
 ## How to run
